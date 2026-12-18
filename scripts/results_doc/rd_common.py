@@ -103,6 +103,11 @@ CONDITIONS = {
                                       "prefill (output = audio after the prefill), plus the ownmect_s2 "
                                       "speaker embedding of the untrimmed prompt; checkpoint and sampling "
                                       "as zonos3-mini_reference"),
+    # ZONOS3-Small in-process (scripts/gen/generate_zonos3_small.py -> zonos3.Engine): audio-only clone.
+    "zonos3-small_reference": ("no-transcript",
+                               "in-process zonos3.Engine, q8 experts; prompt wav codec frames as raw reference "
+                               "prefix, no transcript; seed 0, engine defaults T 0.75 top-k 80 top-p 0.69 rep 2.4, "
+                               "≤1350 frames; zyphra-textnorm except ca fa fil hr"),
     # vLLM-Omni served (scripts/gen/omni_models.sh reftext_policy + generate_omni.py);
     # all unseeded, server-default sampling.
     "omni_voxcpm2": ("no-transcript", "--no-ref-text (reftext_policy); unseeded server defaults"),

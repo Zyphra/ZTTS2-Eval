@@ -100,7 +100,7 @@ gen_default_out_root() {  # <driver> <model> [mode]
             if [ "${mode}" = true ]; then echo "results/inworld_${model}_clone"
             else echo "results/inworld_${model}"; fi ;;
         kokoro) echo "results/kokoro" ;;
-        ming3|moss_tts|phonon|pocket_tts|zonos3_reftext) echo "results/${model}" ;;
+        ming3|moss_tts|phonon|pocket_tts|zonos3_reftext|zonos3_small) echo "results/${model}" ;;
         neutts) echo "results/neutts-2e" ;;
         omni) echo "results/omni_${model}" ;;
         vibevoice) echo "results/vibevoice-rt-0.5b" ;;

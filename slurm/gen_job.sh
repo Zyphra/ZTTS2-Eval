@@ -13,7 +13,8 @@
 # --limit N --list-langs true`:
 #   GEN_SERVER=0  in-process drivers (no server): scripts/gen/run_moss_tts.sh (MOSS-TTS
 #                 family), scripts/gen/run_ming3.sh (Ming-3.0-tts), scripts/gen/run_pocket_tts.sh,
-#                 scripts/gen/run_zonos3_reftext.sh, ... Each GPU's process sees only its GPU.
+#                 scripts/gen/run_zonos3_reftext.sh, scripts/gen/run_zonos3_small.sh, ... Each GPU's
+#                 process sees only its GPU.
 #   GEN_SERVER=1  drivers that start and stop their own server per call and also take
 #                 `--gpu N --port P --workers W`: scripts/gen/run_omni.sh (vLLM-Omni). Every
 #                 leaf starts its own server on its GPU (tts port of slurm/lib_slurm.sh's

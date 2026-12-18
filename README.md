@@ -557,6 +557,7 @@ The other drivers run in-process (no server) from their own venv:
 | `run_vibevoice.sh` | VibeVoice-Realtime-0.5B, preset voices | en de es fr it ja ko nl pl pt | `VIBEVOICE_VENV` | `results/vibevoice-rt-0.5b` |
 | `run_vibevoice15.sh` | `1.5b` (en zh) or `7b` (task basket); vendored inference code, see `third_party/VibeVoice-1.5B/PROVENANCE.md` | per model | `VIBEVOICE15_VENV` | `results/vibevoice-<model>` |
 | `run_zonos3_reftext.sh` | ZONOS3-Mini with the prompt transcript (continuation) | task basket | `ZONOS3_HOME` checkout (`ZONOS3_ENV`, `ZONOS3_PY`) | `results/<model>` (default `zonos3-mini-reftext_embedding`) |
+| `run_zonos3_small.sh` | ZONOS3-Small (`zonos3.Engine`, q8 experts, one GPU): audio-only clone (raw reference prefix, no transcript), engine sampling defaults, seed 0, zyphra-textnorm where it has the language; artifact `ZONOS3_SMALL_ARTIFACT` | task basket | `ZONOS3_SMALL_HOME` (`zonos3` package; `ZONOS3_SMALL_PY`, default its `.venv`) | `results/<model>` (default `zonos3-small_reference`) |
 
 ### Hosted providers
 
