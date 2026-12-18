@@ -287,6 +287,7 @@ RELEASES = {
     "zonos3-mini_reference": ("2026-11-06", "Zyphra release plan"),
     "zonos3-mini_embedding": ("2026-11-06", "Zyphra release plan"),
     "zonos3-mini-reftext_embedding": ("2026-11-06", "Zyphra release plan"),
+    "zonos3-small_reference": ("2026-12-18", "Zyphra/ZONOS3-Small GitHub + Hugging Face repos made public"),
 }
 
 # --- parameter counts -----------------------------------------------------------
@@ -335,6 +336,8 @@ PARAMS = {
     "zonos3-mini_reference": _Z3M,
     "zonos3-mini_embedding": _Z3M,
     "zonos3-mini-reftext_embedding": _Z3M,
+    "zonos3-small_reference": (61.1, 3.8, "Zyphra/ZONOS3-Small card: 61.1B total, ~3.8B active per token "
+                               "(256 experts, top-8 routed)"),
 }
 
 # --- system discovery -------------------------------------------------------

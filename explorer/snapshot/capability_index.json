@@ -1319,6 +1319,13 @@
     "clean": 35,
     "in-the-wild": 20
    },
+   "release": "2026-12-18",
+   "release_source": "Zyphra/ZONOS3-Small GitHub + Hugging Face repos made public",
+   "params": {
+    "total": 61.1,
+    "active": 3.8,
+    "source": "Zyphra/ZONOS3-Small card: 61.1B total, ~3.8B active per token (256 experts, top-8 routed)"
+   },
    "breakdown": {
     "dimensions": [
      {
@@ -6333,6 +6340,13 @@
     "langs": {
      "clean": 35,
      "in-the-wild": 20
+    },
+    "release": "2026-12-18",
+    "release_source": "Zyphra/ZONOS3-Small GitHub + Hugging Face repos made public",
+    "params": {
+     "total": 61.1,
+     "active": 3.8,
+     "source": "Zyphra/ZONOS3-Small card: 61.1B total, ~3.8B active per token (256 experts, top-8 routed)"
     },
     "breakdown": {
      "dimensions": [
