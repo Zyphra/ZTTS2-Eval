@@ -66050,6 +66050,3911 @@
     }
   },
   {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "ar",
+    "wer": [
+      5.248,
+      5.09,
+      5.248
+    ],
+    "wer_ci": [
+      4.766,
+      5.747,
+      4.766,
+      5.747
+    ],
+    "tail50": 0.317,
+    "spk": 80.07,
+    "spk_xutt": null,
+    "msr_utmos": 3.2344,
+    "msr_utmos_ci": [
+      3.214,
+      3.2546
+    ],
+    "mpm_span": 0.0229,
+    "rhythm_x": 3.7982066955717886,
+    "rhythm_rate_x": 3.052352185711209,
+    "pitch_range_x": 3.209494655711907,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1262
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "bg",
+    "wer": [
+      6.037,
+      5.918,
+      6.037
+    ],
+    "wer_ci": [
+      5.571,
+      6.519,
+      5.571,
+      6.519
+    ],
+    "tail50": 0.202,
+    "spk": 72.85,
+    "spk_xutt": null,
+    "msr_utmos": 3.0188,
+    "msr_utmos_ci": [
+      3.0033,
+      3.0341
+    ],
+    "mpm_span": 0.0408,
+    "rhythm_x": 4.840046978847281,
+    "rhythm_rate_x": 4.682561361768233,
+    "pitch_range_x": 2.1316307273364172,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1484
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "ca",
+    "wer": [
+      3.566,
+      3.566,
+      3.566
+    ],
+    "wer_ci": [
+      3.234,
+      3.912,
+      3.234,
+      3.912
+    ],
+    "tail50": 0.0,
+    "spk": 74.88,
+    "spk_xutt": null,
+    "msr_utmos": 3.1134,
+    "msr_utmos_ci": [
+      3.0977,
+      3.129
+    ],
+    "mpm_span": 0.0633,
+    "rhythm_x": 6.261296810944265,
+    "rhythm_rate_x": 7.753922684098476,
+    "pitch_range_x": 1.7097944368545641,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1605
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "cs",
+    "wer": [
+      5.555,
+      5.52,
+      5.555
+    ],
+    "wer_ci": [
+      5.134,
+      5.985,
+      5.134,
+      5.985
+    ],
+    "tail50": 0.057,
+    "spk": 76.13,
+    "spk_xutt": null,
+    "msr_utmos": 3.0907,
+    "msr_utmos_ci": [
+      3.0778,
+      3.1036
+    ],
+    "mpm_span": 0.054,
+    "rhythm_x": 4.529240362489749,
+    "rhythm_rate_x": 4.120620767766221,
+    "pitch_range_x": 1.451657851807313,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1757
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "da",
+    "wer": [
+      5.652,
+      5.302,
+      5.652
+    ],
+    "wer_ci": [
+      5.15,
+      6.179,
+      5.15,
+      6.179
+    ],
+    "tail50": 0.582,
+    "spk": 77.8,
+    "spk_xutt": null,
+    "msr_utmos": 3.4109,
+    "msr_utmos_ci": [
+      3.3996,
+      3.4222
+    ],
+    "mpm_span": 0.0337,
+    "rhythm_x": 3.2999610640085386,
+    "rhythm_rate_x": 4.664667694047863,
+    "pitch_range_x": 1.329418785573505,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1547
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "de",
+    "wer": [
+      2.717,
+      2.689,
+      2.717
+    ],
+    "wer_ci": [
+      2.415,
+      3.031,
+      2.415,
+      3.031
+    ],
+    "tail50": 0.053,
+    "spk": 77.64,
+    "spk_xutt": null,
+    "msr_utmos": 3.2244,
+    "msr_utmos_ci": [
+      3.2128,
+      3.236
+    ],
+    "mpm_span": 0.026,
+    "rhythm_x": 4.792147245662574,
+    "rhythm_rate_x": 5.506015701514309,
+    "pitch_range_x": 1.0583652779793415,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1899
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "el",
+    "wer": [
+      7.34,
+      7.254,
+      7.34
+    ],
+    "wer_ci": [
+      6.886,
+      7.815,
+      6.886,
+      7.815
+    ],
+    "tail50": 0.156,
+    "spk": 74.56,
+    "spk_xutt": null,
+    "msr_utmos": 3.1429,
+    "msr_utmos_ci": [
+      3.131,
+      3.1552
+    ],
+    "mpm_span": 0.0272,
+    "rhythm_x": 5.000890437537829,
+    "rhythm_rate_x": 4.278289968607499,
+    "pitch_range_x": 2.519660912412228,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1918
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "en",
+    "wer": [
+      2.184,
+      2.184,
+      2.184
+    ],
+    "wer_ci": [
+      1.882,
+      2.497,
+      1.882,
+      2.497
+    ],
+    "tail50": 0.0,
+    "spk": 75.68,
+    "spk_xutt": null,
+    "msr_utmos": 3.5335,
+    "msr_utmos_ci": [
+      3.5206,
+      3.5466
+    ],
+    "mpm_span": 0.0493,
+    "rhythm_x": 2.9575137317016336,
+    "rhythm_rate_x": 3.8967123324869926,
+    "pitch_range_x": 0.9812447898177722,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1279
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "es",
+    "wer": [
+      1.928,
+      1.873,
+      1.928
+    ],
+    "wer_ci": [
+      1.64,
+      2.234,
+      1.64,
+      2.234
+    ],
+    "tail50": 0.065,
+    "spk": 81.47,
+    "spk_xutt": null,
+    "msr_utmos": 2.999,
+    "msr_utmos_ci": [
+      2.985,
+      3.0136
+    ],
+    "mpm_span": 0.019,
+    "rhythm_x": 2.9897642839490173,
+    "rhythm_rate_x": 5.235226289180682,
+    "pitch_range_x": 2.050994052499877,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1538
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "fa",
+    "wer": [
+      22.249,
+      20.673,
+      22.17
+    ],
+    "wer_ci": [
+      21.466,
+      23.057,
+      21.411,
+      22.948
+    ],
+    "tail50": 3.498,
+    "spk": 81.17,
+    "spk_xutt": null,
+    "msr_utmos": 3.1219,
+    "msr_utmos_ci": [
+      3.1098,
+      3.1342
+    ],
+    "mpm_span": 0.0334,
+    "rhythm_x": 6.329605529043133,
+    "rhythm_rate_x": 7.145590682963358,
+    "pitch_range_x": 1.6875151134170177,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1944
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "fi",
+    "wer": [
+      5.176,
+      5.039,
+      5.176
+    ],
+    "wer_ci": [
+      4.726,
+      5.647,
+      4.726,
+      5.647
+    ],
+    "tail50": 0.226,
+    "spk": 77.41,
+    "spk_xutt": null,
+    "msr_utmos": 3.3827,
+    "msr_utmos_ci": [
+      3.3663,
+      3.3989
+    ],
+    "mpm_span": 0.0708,
+    "rhythm_x": 1.9512033648025595,
+    "rhythm_rate_x": 4.044088133180925,
+    "pitch_range_x": 1.470212123929824,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1770
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "fil",
+    "wer": [
+      7.542,
+      7.216,
+      7.364
+    ],
+    "wer_ci": [
+      6.901,
+      8.288,
+      6.852,
+      7.881
+    ],
+    "tail50": 0.216,
+    "spk": 81.25,
+    "spk_xutt": null,
+    "msr_utmos": 2.966,
+    "msr_utmos_ci": [
+      2.9487,
+      2.9835
+    ],
+    "mpm_span": 0.0563,
+    "rhythm_x": 5.4510518419766925,
+    "rhythm_rate_x": 9.796760097647281,
+    "pitch_range_x": 1.1676477986640885,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1387
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "fr",
+    "wer": [
+      2.713,
+      2.713,
+      2.713
+    ],
+    "wer_ci": [
+      2.413,
+      3.033,
+      2.413,
+      3.033
+    ],
+    "tail50": 0.0,
+    "spk": 76.08,
+    "spk_xutt": null,
+    "msr_utmos": 3.3279,
+    "msr_utmos_ci": [
+      3.3128,
+      3.3427
+    ],
+    "mpm_span": 0.0413,
+    "rhythm_x": 5.402166576253434,
+    "rhythm_rate_x": 5.465486499085799,
+    "pitch_range_x": 1.566726555242468,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1602
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "he",
+    "wer": [
+      9.986,
+      9.718,
+      9.986
+    ],
+    "wer_ci": [
+      9.425,
+      10.556,
+      9.425,
+      10.556
+    ],
+    "tail50": 0.564,
+    "spk": 72.59,
+    "spk_xutt": null,
+    "msr_utmos": 3.2691,
+    "msr_utmos_ci": [
+      3.257,
+      3.2811
+    ],
+    "mpm_span": 0.0383,
+    "rhythm_x": 6.639686957972794,
+    "rhythm_rate_x": 7.448364397994957,
+    "pitch_range_x": 5.271301214549514,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1952
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "hi",
+    "wer": [
+      10.003,
+      9.785,
+      10.003
+    ],
+    "wer_ci": [
+      9.422,
+      10.574,
+      9.422,
+      10.574
+    ],
+    "tail50": 0.398,
+    "spk": 79.22,
+    "spk_xutt": null,
+    "msr_utmos": 3.0363,
+    "msr_utmos_ci": [
+      3.0205,
+      3.0524
+    ],
+    "mpm_span": 0.0116,
+    "rhythm_x": 3.408054659899757,
+    "rhythm_rate_x": 5.0784105539794275,
+    "pitch_range_x": 3.2216046414850443,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1256
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "hr",
+    "wer": [
+      5.255,
+      5.255,
+      5.255
+    ],
+    "wer_ci": [
+      4.804,
+      5.706,
+      4.804,
+      5.706
+    ],
+    "tail50": 0.0,
+    "spk": 73.41,
+    "spk_xutt": null,
+    "msr_utmos": 3.2112,
+    "msr_utmos_ci": [
+      3.1931,
+      3.2294
+    ],
+    "mpm_span": 0.046,
+    "rhythm_x": 1.6350804270478934,
+    "rhythm_rate_x": 3.373671166983559,
+    "pitch_range_x": 0.8771933479591083,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1196
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "hu",
+    "wer": [
+      7.494,
+      7.385,
+      7.494
+    ],
+    "wer_ci": [
+      6.98,
+      8.011,
+      6.98,
+      8.011
+    ],
+    "tail50": 0.201,
+    "spk": 73.25,
+    "spk_xutt": null,
+    "msr_utmos": 3.4034,
+    "msr_utmos_ci": [
+      3.389,
+      3.4177
+    ],
+    "mpm_span": 0.0543,
+    "rhythm_x": 1.6282814747106251,
+    "rhythm_rate_x": 2.8739111236381736,
+    "pitch_range_x": 5.849388389418461,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1991
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "id",
+    "wer": [
+      3.235,
+      3.182,
+      3.235
+    ],
+    "wer_ci": [
+      2.887,
+      3.596,
+      2.887,
+      3.596
+    ],
+    "tail50": 0.062,
+    "spk": 81.14,
+    "spk_xutt": null,
+    "msr_utmos": 2.8591,
+    "msr_utmos_ci": [
+      2.847,
+      2.8712
+    ],
+    "mpm_span": 0.0231,
+    "rhythm_x": 5.9305958048909675,
+    "rhythm_rate_x": 6.096152375305901,
+    "pitch_range_x": 0.9041621563670136,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1608
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "it",
+    "wer": [
+      1.825,
+      1.825,
+      1.825
+    ],
+    "wer_ci": [
+      1.596,
+      2.071,
+      1.596,
+      2.071
+    ],
+    "tail50": 0.0,
+    "spk": 78.34,
+    "spk_xutt": null,
+    "msr_utmos": 2.9265,
+    "msr_utmos_ci": [
+      2.9129,
+      2.9402
+    ],
+    "mpm_span": 0.0343,
+    "rhythm_x": 3.017015074090018,
+    "rhythm_rate_x": 4.442570439403855,
+    "pitch_range_x": 2.399164857364052,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1931
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "ja",
+    "wer": [
+      2.883,
+      2.632,
+      2.842
+    ],
+    "wer_ci": [
+      2.506,
+      3.298,
+      2.489,
+      3.213
+    ],
+    "tail50": 0.275,
+    "spk": 82.23,
+    "spk_xutt": null,
+    "msr_utmos": 3.3345,
+    "msr_utmos_ci": [
+      3.3185,
+      3.3502
+    ],
+    "mpm_span": 0.041,
+    "rhythm_x": 2.706768217564293,
+    "rhythm_rate_x": 2.9627109482780063,
+    "pitch_range_x": 3.865235592646171,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1456
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "ko",
+    "wer": [
+      4.331,
+      3.965,
+      4.121
+    ],
+    "wer_ci": [
+      3.73,
+      5.11,
+      3.682,
+      4.58
+    ],
+    "tail50": 0.227,
+    "spk": 82.67,
+    "spk_xutt": null,
+    "msr_utmos": 3.1608,
+    "msr_utmos_ci": [
+      3.1454,
+      3.1761
+    ],
+    "mpm_span": 0.0237,
+    "rhythm_x": 1.4629343081445907,
+    "rhythm_rate_x": 1.9564598390293804,
+    "pitch_range_x": 3.4073448623020135,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1324
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "ms",
+    "wer": [
+      4.295,
+      4.266,
+      4.295
+    ],
+    "wer_ci": [
+      3.917,
+      4.678,
+      3.917,
+      4.678
+    ],
+    "tail50": 0.059,
+    "spk": 80.74,
+    "spk_xutt": null,
+    "msr_utmos": 2.9689,
+    "msr_utmos_ci": [
+      2.9551,
+      2.9825
+    ],
+    "mpm_span": 0.0331,
+    "rhythm_x": 5.3646618508114585,
+    "rhythm_rate_x": 5.511653011361628,
+    "pitch_range_x": 1.1506045940954777,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1699
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "nb",
+    "wer": [
+      5.095,
+      5.095,
+      5.095
+    ],
+    "wer_ci": [
+      4.676,
+      5.531,
+      4.676,
+      5.531
+    ],
+    "tail50": 0.0,
+    "spk": 74.67,
+    "spk_xutt": null,
+    "msr_utmos": 3.1398,
+    "msr_utmos_ci": [
+      3.1288,
+      3.1507
+    ],
+    "mpm_span": 0.0493,
+    "rhythm_x": 1.3414077009671455,
+    "rhythm_rate_x": 4.240969820745101,
+    "pitch_range_x": 4.683461513889156,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1337
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "nl",
+    "wer": [
+      3.325,
+      3.283,
+      3.325
+    ],
+    "wer_ci": [
+      2.99,
+      3.688,
+      2.99,
+      3.688
+    ],
+    "tail50": 0.061,
+    "spk": 74.8,
+    "spk_xutt": null,
+    "msr_utmos": 3.316,
+    "msr_utmos_ci": [
+      3.3035,
+      3.3282
+    ],
+    "mpm_span": 0.0359,
+    "rhythm_x": 1.5841847302803205,
+    "rhythm_rate_x": 1.8364289372002565,
+    "pitch_range_x": 1.8392078377758074,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1634
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "pl",
+    "wer": [
+      2.233,
+      2.202,
+      2.233
+    ],
+    "wer_ci": [
+      1.948,
+      2.539,
+      1.948,
+      2.539
+    ],
+    "tail50": 0.056,
+    "spk": 79.64,
+    "spk_xutt": null,
+    "msr_utmos": 3.0189,
+    "msr_utmos_ci": [
+      3.0063,
+      3.0316
+    ],
+    "mpm_span": 0.0201,
+    "rhythm_x": 4.155797321692026,
+    "rhythm_rate_x": 5.103405186129084,
+    "pitch_range_x": 1.3334999798295193,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1792
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "pt",
+    "wer": [
+      2.105,
+      2.067,
+      2.105
+    ],
+    "wer_ci": [
+      1.836,
+      2.391,
+      1.836,
+      2.391
+    ],
+    "tail50": 0.055,
+    "spk": 81.87,
+    "spk_xutt": null,
+    "msr_utmos": 2.9939,
+    "msr_utmos_ci": [
+      2.9812,
+      3.0061
+    ],
+    "mpm_span": 0.0714,
+    "rhythm_x": 6.5113806563810295,
+    "rhythm_rate_x": 8.162194525187953,
+    "pitch_range_x": 1.444095973600615,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1821
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "ro",
+    "wer": [
+      3.083,
+      3.083,
+      3.083
+    ],
+    "wer_ci": [
+      2.805,
+      3.372,
+      2.805,
+      3.372
+    ],
+    "tail50": 0.0,
+    "spk": 77.78,
+    "spk_xutt": null,
+    "msr_utmos": 3.1492,
+    "msr_utmos_ci": [
+      3.1366,
+      3.1618
+    ],
+    "mpm_span": 0.0574,
+    "rhythm_x": 3.3918084605107155,
+    "rhythm_rate_x": 3.6424551229413127,
+    "pitch_range_x": 2.6356519601508017,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1869
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "ru",
+    "wer": [
+      4.237,
+      4.146,
+      4.237
+    ],
+    "wer_ci": [
+      3.821,
+      4.684,
+      3.821,
+      4.684
+    ],
+    "tail50": 0.126,
+    "spk": 79.26,
+    "spk_xutt": null,
+    "msr_utmos": 3.0851,
+    "msr_utmos_ci": [
+      3.0722,
+      3.0978
+    ],
+    "mpm_span": 0.0244,
+    "rhythm_x": 3.953748198657765,
+    "rhythm_rate_x": 4.53690048023432,
+    "pitch_range_x": 1.0125936245394376,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1588
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "sk",
+    "wer": [
+      6.303,
+      6.261,
+      6.303
+    ],
+    "wer_ci": [
+      5.8,
+      6.819,
+      5.8,
+      6.819
+    ],
+    "tail50": 0.074,
+    "spk": 73.64,
+    "spk_xutt": null,
+    "msr_utmos": 3.1104,
+    "msr_utmos_ci": [
+      3.0931,
+      3.1284
+    ],
+    "mpm_span": 0.0305,
+    "rhythm_x": 3.5532472439682596,
+    "rhythm_rate_x": 2.954737064952916,
+    "pitch_range_x": 1.690089894058454,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1348
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "sv",
+    "wer": [
+      3.81,
+      3.718,
+      3.81
+    ],
+    "wer_ci": [
+      3.43,
+      4.208,
+      3.43,
+      4.208
+    ],
+    "tail50": 0.129,
+    "spk": 74.89,
+    "spk_xutt": null,
+    "msr_utmos": 3.3777,
+    "msr_utmos_ci": [
+      3.366,
+      3.3891
+    ],
+    "mpm_span": 0.0608,
+    "rhythm_x": 1.9478853769763775,
+    "rhythm_rate_x": 7.414776734689183,
+    "pitch_range_x": 2.289459030545078,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1551
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "th",
+    "wer": [
+      3.503,
+      3.433,
+      3.503
+    ],
+    "wer_ci": [
+      3.137,
+      3.888,
+      3.137,
+      3.888
+    ],
+    "tail50": 0.113,
+    "spk": 80.68,
+    "spk_xutt": null,
+    "msr_utmos": 3.1385,
+    "msr_utmos_ci": [
+      3.1229,
+      3.1529
+    ],
+    "mpm_span": 0.0554,
+    "rhythm_x": 3.294665200209088,
+    "rhythm_rate_x": 4.723186928272156,
+    "pitch_range_x": 3.5974581086925363,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1770
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "tr",
+    "wer": [
+      4.174,
+      4.041,
+      4.174
+    ],
+    "wer_ci": [
+      3.763,
+      4.601,
+      3.763,
+      4.601
+    ],
+    "tail50": 0.184,
+    "spk": 80.99,
+    "spk_xutt": null,
+    "msr_utmos": 3.0435,
+    "msr_utmos_ci": [
+      3.0314,
+      3.0562
+    ],
+    "mpm_span": 0.034,
+    "rhythm_x": 4.724617886675622,
+    "rhythm_rate_x": 4.264041688786986,
+    "pitch_range_x": 2.1621004032323055,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1629
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "uk",
+    "wer": [
+      3.748,
+      3.681,
+      3.748
+    ],
+    "wer_ci": [
+      3.397,
+      4.115,
+      3.397,
+      4.115
+    ],
+    "tail50": 0.119,
+    "spk": 75.28,
+    "spk_xutt": null,
+    "msr_utmos": 3.2106,
+    "msr_utmos_ci": [
+      3.1954,
+      3.2261
+    ],
+    "mpm_span": 0.0633,
+    "rhythm_x": 5.341101449447621,
+    "rhythm_rate_x": 4.243807563130613,
+    "pitch_range_x": 1.2102816287542917,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1684
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "vi",
+    "wer": [
+      2.613,
+      2.58,
+      2.613
+    ],
+    "wer_ci": [
+      2.342,
+      2.9,
+      2.342,
+      2.9
+    ],
+    "tail50": 0.054,
+    "spk": 83.86,
+    "spk_xutt": null,
+    "msr_utmos": 3.025,
+    "msr_utmos_ci": [
+      3.0108,
+      3.0394
+    ],
+    "mpm_span": 0.0847,
+    "rhythm_x": 5.488125046754396,
+    "rhythm_rate_x": 7.40435934871169,
+    "pitch_range_x": 2.1638689697917584,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1849
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "zh",
+    "wer": [
+      3.638,
+      3.331,
+      3.57
+    ],
+    "wer_ci": [
+      3.171,
+      4.123,
+      3.142,
+      4.001
+    ],
+    "tail50": 0.335,
+    "spk": 83.96,
+    "spk_xutt": null,
+    "msr_utmos": 3.1532,
+    "msr_utmos_ci": [
+      3.1394,
+      3.1669
+    ],
+    "mpm_span": 0.0605,
+    "rhythm_x": 2.4101894742678183,
+    "rhythm_rate_x": 2.9138957849094136,
+    "pitch_range_x": 1.4234088959837503,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 2089
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "ar",
+    "wer": [
+      5.903,
+      5.903,
+      5.903
+    ],
+    "wer_ci": [
+      4.516,
+      7.46,
+      4.516,
+      7.46
+    ],
+    "tail50": 0.0,
+    "spk": 79.732,
+    "spk_xutt": null,
+    "msr_utmos": 3.1832,
+    "msr_utmos_ci": [
+      3.112,
+      3.253
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 107,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 107,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "bg",
+    "wer": [
+      6.14,
+      6.14,
+      6.14
+    ],
+    "wer_ci": [
+      4.838,
+      7.607,
+      4.838,
+      7.607
+    ],
+    "tail50": 0.0,
+    "spk": 72.904,
+    "spk_xutt": null,
+    "msr_utmos": 3.0074,
+    "msr_utmos_ci": [
+      2.946,
+      3.068
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 108,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 108,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "ca",
+    "wer": [
+      3.565,
+      3.565,
+      3.565
+    ],
+    "wer_ci": [
+      2.385,
+      5.006,
+      2.385,
+      5.006
+    ],
+    "tail50": 0.0,
+    "spk": 75.406,
+    "spk_xutt": null,
+    "msr_utmos": 3.0917,
+    "msr_utmos_ci": [
+      3.028,
+      3.155
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 104,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 104,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "cs",
+    "wer": [
+      5.922,
+      5.388,
+      5.922
+    ],
+    "wer_ci": [
+      4.28,
+      7.846,
+      4.28,
+      7.846
+    ],
+    "tail50": 0.871,
+    "spk": 76.0,
+    "spk_xutt": null,
+    "msr_utmos": 3.0829,
+    "msr_utmos_ci": [
+      3.027,
+      3.138
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 113,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 113,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "da",
+    "wer": [
+      4.949,
+      4.949,
+      4.949
+    ],
+    "wer_ci": [
+      3.802,
+      6.174,
+      3.802,
+      6.174
+    ],
+    "tail50": 0.0,
+    "spk": 77.696,
+    "spk_xutt": null,
+    "msr_utmos": 3.4341,
+    "msr_utmos_ci": [
+      3.395,
+      3.472
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 125,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 125,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "de",
+    "wer": [
+      2.071,
+      2.071,
+      2.071
+    ],
+    "wer_ci": [
+      1.128,
+      3.152,
+      1.128,
+      3.152
+    ],
+    "tail50": 0.0,
+    "spk": 77.153,
+    "spk_xutt": null,
+    "msr_utmos": 3.2795,
+    "msr_utmos_ci": [
+      3.224,
+      3.334
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 77,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 77,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "el",
+    "wer": [
+      8.159,
+      8.159,
+      8.159
+    ],
+    "wer_ci": [
+      6.511,
+      9.895,
+      6.511,
+      9.895
+    ],
+    "tail50": 0.0,
+    "spk": 75.252,
+    "spk_xutt": null,
+    "msr_utmos": 3.1399,
+    "msr_utmos_ci": [
+      3.081,
+      3.2
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 94,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 94,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "en",
+    "wer": [
+      1.871,
+      1.871,
+      1.871
+    ],
+    "wer_ci": [
+      0.964,
+      2.972,
+      0.964,
+      2.972
+    ],
+    "tail50": 0.0,
+    "spk": 76.652,
+    "spk_xutt": null,
+    "msr_utmos": 3.5229,
+    "msr_utmos_ci": [
+      3.454,
+      3.59
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 53,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 53,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "es",
+    "wer": [
+      1.942,
+      1.942,
+      1.942
+    ],
+    "wer_ci": [
+      0.946,
+      3.127,
+      0.946,
+      3.127
+    ],
+    "tail50": 0.0,
+    "spk": 81.18,
+    "spk_xutt": null,
+    "msr_utmos": 2.9985,
+    "msr_utmos_ci": [
+      2.924,
+      3.073
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 61,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 61,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "fa",
+    "wer": [
+      21.2,
+      20.239,
+      21.2
+    ],
+    "wer_ci": [
+      19.116,
+      23.432,
+      19.116,
+      23.432
+    ],
+    "tail50": 2.632,
+    "spk": 81.067,
+    "spk_xutt": null,
+    "msr_utmos": 3.1552,
+    "msr_utmos_ci": [
+      3.104,
+      3.207
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 114,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 114,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "fi",
+    "wer": [
+      4.734,
+      4.734,
+      4.734
+    ],
+    "wer_ci": [
+      3.588,
+      5.969,
+      3.588,
+      5.969
+    ],
+    "tail50": 0.0,
+    "spk": 78.116,
+    "spk_xutt": null,
+    "msr_utmos": 3.411,
+    "msr_utmos_ci": [
+      3.349,
+      3.472
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 126,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 126,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "fil",
+    "wer": [
+      7.804,
+      7.804,
+      7.804
+    ],
+    "wer_ci": [
+      6.01,
+      9.684,
+      6.01,
+      9.684
+    ],
+    "tail50": 0.0,
+    "spk": 81.317,
+    "spk_xutt": null,
+    "msr_utmos": 2.9681,
+    "msr_utmos_ci": [
+      2.902,
+      3.033
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 81,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 81,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "fr",
+    "wer": [
+      1.902,
+      1.902,
+      1.902
+    ],
+    "wer_ci": [
+      1.06,
+      2.846,
+      1.06,
+      2.846
+    ],
+    "tail50": 0.0,
+    "spk": 76.1,
+    "spk_xutt": null,
+    "msr_utmos": 3.3244,
+    "msr_utmos_ci": [
+      3.262,
+      3.386
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 75,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 75,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "he",
+    "wer": [
+      10.064,
+      10.064,
+      10.064
+    ],
+    "wer_ci": [
+      8.323,
+      11.818,
+      8.323,
+      11.818
+    ],
+    "tail50": 0.0,
+    "spk": 72.709,
+    "spk_xutt": null,
+    "msr_utmos": 3.2836,
+    "msr_utmos_ci": [
+      3.233,
+      3.335
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 95,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 95,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "hi",
+    "wer": [
+      9.478,
+      9.147,
+      9.478
+    ],
+    "wer_ci": [
+      8.077,
+      10.994,
+      8.077,
+      10.994
+    ],
+    "tail50": 0.748,
+    "spk": 80.163,
+    "spk_xutt": null,
+    "msr_utmos": 3.0379,
+    "msr_utmos_ci": [
+      2.984,
+      3.093
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 133,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 133,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "hr",
+    "wer": [
+      5.814,
+      5.814,
+      5.814
+    ],
+    "wer_ci": [
+      4.426,
+      7.304,
+      4.426,
+      7.304
+    ],
+    "tail50": 0.0,
+    "spk": 73.124,
+    "spk_xutt": null,
+    "msr_utmos": 3.2075,
+    "msr_utmos_ci": [
+      3.154,
+      3.264
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 119,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 119,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "hu",
+    "wer": [
+      7.576,
+      7.576,
+      7.576
+    ],
+    "wer_ci": [
+      6.018,
+      9.166,
+      6.018,
+      9.166
+    ],
+    "tail50": 0.0,
+    "spk": 73.116,
+    "spk_xutt": null,
+    "msr_utmos": 3.464,
+    "msr_utmos_ci": [
+      3.407,
+      3.52
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 112,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 112,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "id",
+    "wer": [
+      3.067,
+      3.067,
+      3.067
+    ],
+    "wer_ci": [
+      2.128,
+      4.068,
+      2.128,
+      4.068
+    ],
+    "tail50": 0.0,
+    "spk": 81.328,
+    "spk_xutt": null,
+    "msr_utmos": 2.8567,
+    "msr_utmos_ci": [
+      2.804,
+      2.91
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 105,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 105,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "it",
+    "wer": [
+      1.482,
+      1.482,
+      1.482
+    ],
+    "wer_ci": [
+      0.748,
+      2.364,
+      0.748,
+      2.364
+    ],
+    "tail50": 0.0,
+    "spk": 78.487,
+    "spk_xutt": null,
+    "msr_utmos": 2.8937,
+    "msr_utmos_ci": [
+      2.836,
+      2.953
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 67,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 67,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "ja",
+    "wer": [
+      2.46,
+      2.46,
+      2.46
+    ],
+    "wer_ci": [
+      1.603,
+      3.464,
+      1.603,
+      3.464
+    ],
+    "tail50": 0.0,
+    "spk": 82.131,
+    "spk_xutt": null,
+    "msr_utmos": 3.3073,
+    "msr_utmos_ci": [
+      3.239,
+      3.371
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 76,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 76,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "ko",
+    "wer": [
+      5.151,
+      5.151,
+      5.151
+    ],
+    "wer_ci": [
+      3.414,
+      7.33,
+      3.414,
+      7.33
+    ],
+    "tail50": 0.0,
+    "spk": 82.505,
+    "spk_xutt": null,
+    "msr_utmos": 3.2043,
+    "msr_utmos_ci": [
+      3.149,
+      3.258
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 82,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 82,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "ms",
+    "wer": [
+      5.663,
+      4.744,
+      5.632
+    ],
+    "wer_ci": [
+      3.746,
+      8.156,
+      3.746,
+      8.071
+    ],
+    "tail50": 0.933,
+    "spk": 80.36,
+    "spk_xutt": null,
+    "msr_utmos": 2.9683,
+    "msr_utmos_ci": [
+      2.917,
+      3.018
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 110,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 110,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "nb",
+    "wer": [
+      5.385,
+      5.385,
+      5.385
+    ],
+    "wer_ci": [
+      4.26,
+      6.592,
+      4.26,
+      6.592
+    ],
+    "tail50": 0.0,
+    "spk": 75.141,
+    "spk_xutt": null,
+    "msr_utmos": 3.1519,
+    "msr_utmos_ci": [
+      3.116,
+      3.188
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 126,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 126,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "nl",
+    "wer": [
+      3.557,
+      3.557,
+      3.557
+    ],
+    "wer_ci": [
+      2.353,
+      4.932,
+      2.353,
+      4.932
+    ],
+    "tail50": 0.0,
+    "spk": 74.905,
+    "spk_xutt": null,
+    "msr_utmos": 3.3217,
+    "msr_utmos_ci": [
+      3.275,
+      3.368
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 105,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 105,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "pl",
+    "wer": [
+      2.356,
+      2.356,
+      2.356
+    ],
+    "wer_ci": [
+      1.627,
+      3.14,
+      1.627,
+      3.14
+    ],
+    "tail50": 0.0,
+    "spk": 79.996,
+    "spk_xutt": null,
+    "msr_utmos": 2.9972,
+    "msr_utmos_ci": [
+      2.946,
+      3.05
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 98,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 98,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "pt",
+    "wer": [
+      1.926,
+      1.926,
+      1.926
+    ],
+    "wer_ci": [
+      1.044,
+      2.996,
+      1.044,
+      2.996
+    ],
+    "tail50": 0.0,
+    "spk": 82.009,
+    "spk_xutt": null,
+    "msr_utmos": 2.9913,
+    "msr_utmos_ci": [
+      2.933,
+      3.051
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 82,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 82,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "ro",
+    "wer": [
+      2.611,
+      2.611,
+      2.611
+    ],
+    "wer_ci": [
+      1.786,
+      3.535,
+      1.786,
+      3.535
+    ],
+    "tail50": 0.0,
+    "spk": 78.402,
+    "spk_xutt": null,
+    "msr_utmos": 3.1266,
+    "msr_utmos_ci": [
+      3.072,
+      3.181
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 109,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 109,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "ru",
+    "wer": [
+      4.157,
+      4.157,
+      4.157
+    ],
+    "wer_ci": [
+      2.715,
+      5.832,
+      2.715,
+      5.832
+    ],
+    "tail50": 0.0,
+    "spk": 78.171,
+    "spk_xutt": null,
+    "msr_utmos": 3.056,
+    "msr_utmos_ci": [
+      3.003,
+      3.11
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 70,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 70,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "sk",
+    "wer": [
+      7.215,
+      7.215,
+      7.215
+    ],
+    "wer_ci": [
+      5.832,
+      8.638,
+      5.832,
+      8.638
+    ],
+    "tail50": 0.0,
+    "spk": 73.649,
+    "spk_xutt": null,
+    "msr_utmos": 3.0487,
+    "msr_utmos_ci": [
+      2.993,
+      3.107
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 114,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 114,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "sv",
+    "wer": [
+      3.598,
+      3.598,
+      3.598
+    ],
+    "wer_ci": [
+      2.481,
+      4.85,
+      2.481,
+      4.85
+    ],
+    "tail50": 0.0,
+    "spk": 75.399,
+    "spk_xutt": null,
+    "msr_utmos": 3.3574,
+    "msr_utmos_ci": [
+      3.314,
+      3.401
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 123,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 123,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "th",
+    "wer": [
+      3.044,
+      3.044,
+      3.044
+    ],
+    "wer_ci": [
+      2.118,
+      4.15,
+      2.118,
+      4.15
+    ],
+    "tail50": 0.0,
+    "spk": 80.98,
+    "spk_xutt": null,
+    "msr_utmos": 3.111,
+    "msr_utmos_ci": [
+      3.044,
+      3.176
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 89,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 89,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "tr",
+    "wer": [
+      4.381,
+      4.381,
+      4.381
+    ],
+    "wer_ci": [
+      3.125,
+      5.721,
+      3.125,
+      5.721
+    ],
+    "tail50": 0.0,
+    "spk": 80.663,
+    "spk_xutt": null,
+    "msr_utmos": 3.0398,
+    "msr_utmos_ci": [
+      2.991,
+      3.087
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 113,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 113,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "uk",
+    "wer": [
+      4.217,
+      4.217,
+      4.217
+    ],
+    "wer_ci": [
+      2.864,
+      5.706,
+      2.864,
+      5.706
+    ],
+    "tail50": 0.0,
+    "spk": 76.577,
+    "spk_xutt": null,
+    "msr_utmos": 3.1676,
+    "msr_utmos_ci": [
+      3.104,
+      3.232
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 90,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 90,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "vi",
+    "wer": [
+      2.348,
+      2.348,
+      2.348
+    ],
+    "wer_ci": [
+      1.706,
+      3.056,
+      1.706,
+      3.056
+    ],
+    "tail50": 0.0,
+    "spk": 84.011,
+    "spk_xutt": null,
+    "msr_utmos": 2.9915,
+    "msr_utmos_ci": [
+      2.94,
+      3.043
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 149,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 149,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "zh",
+    "wer": [
+      3.324,
+      3.324,
+      3.324
+    ],
+    "wer_ci": [
+      2.041,
+      4.777,
+      2.041,
+      4.777
+    ],
+    "tail50": 0.0,
+    "spk": 83.71,
+    "spk_xutt": null,
+    "msr_utmos": 3.161,
+    "msr_utmos_ci": [
+      3.093,
+      3.23
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 95,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 95,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "ar",
+    "wer": [
+      8.384,
+      6.739,
+      8.361
+    ],
+    "wer_ci": [
+      7.656,
+      9.151,
+      7.643,
+      9.118
+    ],
+    "tail50": 2.392,
+    "spk": 75.07,
+    "spk_xutt": 67.67,
+    "msr_utmos": 2.3507,
+    "msr_utmos_ci": [
+      2.3264,
+      2.375
+    ],
+    "mpm_span": null,
+    "rhythm_x": 1.9865198847036287,
+    "rhythm_rate_x": 1.5108472365367929,
+    "pitch_range_x": 2.992172530626289,
+    "paired_dur": 0.19302551164974982,
+    "paired_pause": 0.8340080971659919,
+    "paired_range": 0.40209867123738113,
+    "n": 1463
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "de",
+    "wer": [
+      2.939,
+      2.708,
+      2.939
+    ],
+    "wer_ci": [
+      2.517,
+      3.408,
+      2.517,
+      3.408
+    ],
+    "tail50": 0.331,
+    "spk": 72.95,
+    "spk_xutt": 63.41,
+    "msr_utmos": 2.5836,
+    "msr_utmos_ci": [
+      2.5482,
+      2.6195
+    ],
+    "mpm_span": null,
+    "rhythm_x": 0.7249024782537905,
+    "rhythm_rate_x": 2.067109020112796,
+    "pitch_range_x": 2.535531754524682,
+    "paired_dur": 0.18194272303401154,
+    "paired_pause": 0.876,
+    "paired_range": 0.4813655279703542,
+    "n": 905
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "en",
+    "wer": [
+      2.589,
+      2.331,
+      2.589
+    ],
+    "wer_ci": [
+      2.251,
+      2.948,
+      2.251,
+      2.948
+    ],
+    "tail50": 0.402,
+    "spk": 71.96,
+    "spk_xutt": 62.02,
+    "msr_utmos": 2.7076,
+    "msr_utmos_ci": [
+      2.6792,
+      2.7363
+    ],
+    "mpm_span": null,
+    "rhythm_x": 1.7014252560228935,
+    "rhythm_rate_x": 2.8592587568245422,
+    "pitch_range_x": 2.4800852283508634,
+    "paired_dur": 0.19751606597990184,
+    "paired_pause": 0.816,
+    "paired_range": 0.4525124483976935,
+    "n": 1491
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "es",
+    "wer": [
+      2.59,
+      2.043,
+      2.59
+    ],
+    "wer_ci": [
+      2.212,
+      3.015,
+      2.212,
+      3.015
+    ],
+    "tail50": 0.671,
+    "spk": 74.54,
+    "spk_xutt": 65.6,
+    "msr_utmos": 2.35,
+    "msr_utmos_ci": [
+      2.3245,
+      2.3751
+    ],
+    "mpm_span": null,
+    "rhythm_x": 1.5090003218712542,
+    "rhythm_rate_x": 1.892517636232701,
+    "pitch_range_x": 2.3061181071710326,
+    "paired_dur": 0.19315371881201754,
+    "paired_pause": 0.922,
+    "paired_range": 0.3729192644256022,
+    "n": 1490
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "fr",
+    "wer": [
+      2.996,
+      2.701,
+      2.996
+    ],
+    "wer_ci": [
+      2.66,
+      3.373,
+      2.66,
+      3.373
+    ],
+    "tail50": 0.403,
+    "spk": 72.26,
+    "spk_xutt": 63.34,
+    "msr_utmos": 2.4709,
+    "msr_utmos_ci": [
+      2.4464,
+      2.4952
+    ],
+    "mpm_span": null,
+    "rhythm_x": 2.893563997537361,
+    "rhythm_rate_x": 3.6167934394497525,
+    "pitch_range_x": 2.177842380788016,
+    "paired_dur": 0.20422105470376445,
+    "paired_pause": 0.9559118236472945,
+    "paired_range": 0.36716713514054683,
+    "n": 1490
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "hi",
+    "wer": [
+      9.28,
+      8.17,
+      9.28
+    ],
+    "wer_ci": [
+      8.654,
+      9.916,
+      8.654,
+      9.916
+    ],
+    "tail50": 1.679,
+    "spk": 71.71,
+    "spk_xutt": 63.19,
+    "msr_utmos": 2.4499,
+    "msr_utmos_ci": [
+      2.4259,
+      2.4734
+    ],
+    "mpm_span": null,
+    "rhythm_x": 1.3985458996075155,
+    "rhythm_rate_x": 1.345566739544241,
+    "pitch_range_x": 2.517472918021635,
+    "paired_dur": 0.17997699464788278,
+    "paired_pause": 0.632,
+    "paired_range": 0.44028937616544733,
+    "n": 1489
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "id",
+    "wer": [
+      9.185,
+      8.011,
+      9.185
+    ],
+    "wer_ci": [
+      7.865,
+      10.604,
+      7.865,
+      10.604
+    ],
+    "tail50": 1.489,
+    "spk": 74.02,
+    "spk_xutt": 66.19,
+    "msr_utmos": 2.2748,
+    "msr_utmos_ci": [
+      2.2294,
+      2.3199
+    ],
+    "mpm_span": null,
+    "rhythm_x": 1.1678369699047622,
+    "rhythm_rate_x": 1.6357146408537584,
+    "pitch_range_x": 1.7658382688573881,
+    "paired_dur": 0.21856271478201722,
+    "paired_pause": 0.8312655086848635,
+    "paired_range": 0.44057287586861127,
+    "n": 403
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "it",
+    "wer": [
+      3.519,
+      2.671,
+      3.519
+    ],
+    "wer_ci": [
+      2.778,
+      4.329,
+      2.778,
+      4.329
+    ],
+    "tail50": 1.153,
+    "spk": 74.66,
+    "spk_xutt": 65.58,
+    "msr_utmos": 2.2855,
+    "msr_utmos_ci": [
+      2.246,
+      2.3238
+    ],
+    "mpm_span": null,
+    "rhythm_x": 2.1642980144453787,
+    "rhythm_rate_x": 2.2514080487371944,
+    "pitch_range_x": 1.49248992043626,
+    "paired_dur": 0.2069637152291816,
+    "paired_pause": 0.7835671342685371,
+    "paired_range": 0.4552908135372522,
+    "n": 607
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "ja",
+    "wer": [
+      3.837,
+      3.129,
+      3.837
+    ],
+    "wer_ci": [
+      3.111,
+      4.631,
+      3.111,
+      4.631
+    ],
+    "tail50": 0.884,
+    "spk": 74.47,
+    "spk_xutt": 67.84,
+    "msr_utmos": 2.4249,
+    "msr_utmos_ci": [
+      2.3831,
+      2.4655
+    ],
+    "mpm_span": null,
+    "rhythm_x": 1.645420927016092,
+    "rhythm_rate_x": 1.1242112783486153,
+    "pitch_range_x": 0.782359981575678,
+    "paired_dur": 0.17805832468049076,
+    "paired_pause": 0.627254509018036,
+    "paired_range": 0.3984930977688019,
+    "n": 679
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "ko",
+    "wer": [
+      3.821,
+      3.395,
+      3.821
+    ],
+    "wer_ci": [
+      2.942,
+      4.773,
+      2.942,
+      4.773
+    ],
+    "tail50": 0.503,
+    "spk": 73.42,
+    "spk_xutt": 66.75,
+    "msr_utmos": 2.6065,
+    "msr_utmos_ci": [
+      2.5532,
+      2.6609
+    ],
+    "mpm_span": null,
+    "rhythm_x": 1.0299945025833188,
+    "rhythm_rate_x": 1.6622185431723189,
+    "pitch_range_x": 0.8171929601122987,
+    "paired_dur": 0.1984078723186408,
+    "paired_pause": 0.6180904522613065,
+    "paired_range": 0.305943862150276,
+    "n": 398
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "nl",
+    "wer": [
+      4.879,
+      4.358,
+      4.879
+    ],
+    "wer_ci": [
+      3.729,
+      6.187,
+      3.729,
+      6.187
+    ],
+    "tail50": 0.926,
+    "spk": 71.24,
+    "spk_xutt": 62.7,
+    "msr_utmos": 2.5382,
+    "msr_utmos_ci": [
+      2.474,
+      2.6027
+    ],
+    "mpm_span": null,
+    "rhythm_x": 0.9406370891146895,
+    "rhythm_rate_x": 1.129922896628999,
+    "pitch_range_x": 1.2761165448267495,
+    "paired_dur": 0.21683950345204656,
+    "paired_pause": 0.7255813953488373,
+    "paired_range": 0.3771194070415266,
+    "n": 216
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "pl",
+    "wer": [
+      4.167,
+      3.554,
+      4.167
+    ],
+    "wer_ci": [
+      3.332,
+      5.139,
+      3.332,
+      5.139
+    ],
+    "tail50": 0.713,
+    "spk": 76.92,
+    "spk_xutt": 68.31,
+    "msr_utmos": 2.4682,
+    "msr_utmos_ci": [
+      2.4238,
+      2.5136
+    ],
+    "mpm_span": null,
+    "rhythm_x": 2.001352223842337,
+    "rhythm_rate_x": 1.8756873983726725,
+    "pitch_range_x": 2.580465198607187,
+    "paired_dur": 0.20662654437663838,
+    "paired_pause": 0.9026128266033254,
+    "paired_range": 0.47536110811231275,
+    "n": 421
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "pt",
+    "wer": [
+      3.226,
+      2.753,
+      3.226
+    ],
+    "wer_ci": [
+      2.835,
+      3.651,
+      2.835,
+      3.651
+    ],
+    "tail50": 0.602,
+    "spk": 75.51,
+    "spk_xutt": 67.67,
+    "msr_utmos": 2.4034,
+    "msr_utmos_ci": [
+      2.3786,
+      2.4285
+    ],
+    "mpm_span": null,
+    "rhythm_x": 2.15162540549962,
+    "rhythm_rate_x": 2.6785082644459646,
+    "pitch_range_x": 1.6838453399140447,
+    "paired_dur": 0.2025279095473694,
+    "paired_pause": 0.9559118236472945,
+    "paired_range": 0.3708373817140932,
+    "n": 1496
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "ru",
+    "wer": [
+      4.492,
+      4.05,
+      4.486
+    ],
+    "wer_ci": [
+      4.07,
+      4.946,
+      4.066,
+      4.934
+    ],
+    "tail50": 0.537,
+    "spk": 75.35,
+    "spk_xutt": 66.13,
+    "msr_utmos": 2.3869,
+    "msr_utmos_ci": [
+      2.3633,
+      2.4113
+    ],
+    "mpm_span": null,
+    "rhythm_x": 3.2783928041500303,
+    "rhythm_rate_x": 2.374860995326095,
+    "pitch_range_x": 1.4652094545204657,
+    "paired_dur": 0.20075890831082227,
+    "paired_pause": 0.796,
+    "paired_range": 0.37196928321825196,
+    "n": 1490
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "th",
+    "wer": [
+      3.332,
+      2.208,
+      3.332
+    ],
+    "wer_ci": [
+      1.889,
+      5.187,
+      1.889,
+      5.187
+    ],
+    "tail50": 1.149,
+    "spk": 75.79,
+    "spk_xutt": 69.83,
+    "msr_utmos": 2.5559,
+    "msr_utmos_ci": [
+      2.4815,
+      2.6322
+    ],
+    "mpm_span": null,
+    "rhythm_x": 1.109691296109597,
+    "rhythm_rate_x": 0.8646154010752475,
+    "pitch_range_x": 0.7989855955251219,
+    "paired_dur": 0.2338804516442724,
+    "paired_pause": 0.7109826589595376,
+    "paired_range": 0.3044925552582696,
+    "n": 174
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "tl",
+    "wer": [
+      7.062,
+      6.47,
+      7.062
+    ],
+    "wer_ci": [
+      6.423,
+      7.75,
+      6.423,
+      7.75
+    ],
+    "tail50": 0.86,
+    "spk": 72.48,
+    "spk_xutt": 64.98,
+    "msr_utmos": 2.4642,
+    "msr_utmos_ci": [
+      2.4367,
+      2.4914
+    ],
+    "mpm_span": null,
+    "rhythm_x": 1.085741183231977,
+    "rhythm_rate_x": 2.4466541925726912,
+    "pitch_range_x": 1.614951185348745,
+    "paired_dur": 0.22352054500186874,
+    "paired_pause": 0.856,
+    "paired_range": 0.48386332858954073,
+    "n": 1047
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "tr",
+    "wer": [
+      6.787,
+      6.061,
+      6.719
+    ],
+    "wer_ci": [
+      6.074,
+      7.561,
+      6.049,
+      7.432
+    ],
+    "tail50": 0.926,
+    "spk": 75.55,
+    "spk_xutt": 67.94,
+    "msr_utmos": 2.3722,
+    "msr_utmos_ci": [
+      2.3416,
+      2.4036
+    ],
+    "mpm_span": null,
+    "rhythm_x": 1.3471710427577501,
+    "rhythm_rate_x": 1.7122554083731285,
+    "pitch_range_x": 1.254111706450182,
+    "paired_dur": 0.19149107571510987,
+    "paired_pause": 0.926,
+    "paired_range": 0.432299909515642,
+    "n": 972
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "uk",
+    "wer": [
+      5.256,
+      5.256,
+      5.256
+    ],
+    "wer_ci": [
+      3.889,
+      6.762,
+      3.889,
+      6.762
+    ],
+    "tail50": 0.0,
+    "spk": 75.37,
+    "spk_xutt": 66.98,
+    "msr_utmos": 2.4538,
+    "msr_utmos_ci": [
+      2.3746,
+      2.5348
+    ],
+    "mpm_span": null,
+    "rhythm_x": 1.3196593313012386,
+    "rhythm_rate_x": 0.9138730715313936,
+    "pitch_range_x": 1.058476499966203,
+    "paired_dur": 0.19952215582520064,
+    "paired_pause": 0.5258620689655172,
+    "paired_range": 0.32297504561309776,
+    "n": 116
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "vi",
+    "wer": [
+      3.211,
+      3.211,
+      3.211
+    ],
+    "wer_ci": [
+      2.297,
+      4.241,
+      2.297,
+      4.241
+    ],
+    "tail50": 0.0,
+    "spk": 76.68,
+    "spk_xutt": 71.4,
+    "msr_utmos": 2.4034,
+    "msr_utmos_ci": [
+      2.2939,
+      2.5135
+    ],
+    "mpm_span": null,
+    "rhythm_x": 0.8281514159901454,
+    "rhythm_rate_x": 0.9688783259906915,
+    "pitch_range_x": 0.9835478990023875,
+    "paired_dur": 0.22489321178899913,
+    "paired_pause": 1.0,
+    "paired_range": 0.2991183705133914,
+    "n": 108
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "zh",
+    "wer": [
+      2.943,
+      2.41,
+      2.881
+    ],
+    "wer_ci": [
+      2.279,
+      3.695,
+      2.26,
+      3.575
+    ],
+    "tail50": 0.571,
+    "spk": 75.04,
+    "spk_xutt": 69.03,
+    "msr_utmos": 2.4529,
+    "msr_utmos_ci": [
+      2.4134,
+      2.4904
+    ],
+    "mpm_span": null,
+    "rhythm_x": 0.6995461251278394,
+    "rhythm_rate_x": 0.9515818041889421,
+    "pitch_range_x": 0.9045598522193553,
+    "paired_dur": 0.1956732130144814,
+    "paired_pause": 0.7404426559356136,
+    "paired_range": 0.3762102101935414,
+    "n": 700
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "ar",
+    "wer": [
+      10.212,
+      7.685,
+      10.212
+    ],
+    "wer_ci": [
+      7.068,
+      13.98,
+      7.068,
+      13.98
+    ],
+    "tail50": 3.125,
+    "spk": 74.645,
+    "spk_xutt": 67.939,
+    "msr_utmos": 2.3381,
+    "msr_utmos_ci": [
+      2.256,
+      2.422
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 115,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 115,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "de",
+    "wer": [
+      3.685,
+      3.685,
+      3.685
+    ],
+    "wer_ci": [
+      2.488,
+      4.968,
+      2.488,
+      4.968
+    ],
+    "tail50": 0.0,
+    "spk": 73.508,
+    "spk_xutt": 63.991,
+    "msr_utmos": 2.5792,
+    "msr_utmos_ci": [
+      2.439,
+      2.719
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 65,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 65,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "en",
+    "wer": [
+      1.419,
+      1.419,
+      1.419
+    ],
+    "wer_ci": [
+      0.685,
+      2.262,
+      0.685,
+      2.262
+    ],
+    "tail50": 0.0,
+    "spk": 73.245,
+    "spk_xutt": 63.892,
+    "msr_utmos": 2.6374,
+    "msr_utmos_ci": [
+      2.475,
+      2.8
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 50,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 50,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "es",
+    "wer": [
+      2.046,
+      2.046,
+      2.046
+    ],
+    "wer_ci": [
+      0.924,
+      3.503,
+      0.924,
+      3.503
+    ],
+    "tail50": 0.0,
+    "spk": 74.942,
+    "spk_xutt": 66.286,
+    "msr_utmos": 2.4058,
+    "msr_utmos_ci": [
+      2.283,
+      2.531
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 65,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 65,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "fr",
+    "wer": [
+      1.688,
+      1.688,
+      1.688
+    ],
+    "wer_ci": [
+      1.063,
+      2.376,
+      1.063,
+      2.376
+    ],
+    "tail50": 0.0,
+    "spk": 72.71,
+    "spk_xutt": 64.129,
+    "msr_utmos": 2.475,
+    "msr_utmos_ci": [
+      2.371,
+      2.581
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 70,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 70,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "hi",
+    "wer": [
+      8.337,
+      8.027,
+      8.337
+    ],
+    "wer_ci": [
+      6.514,
+      10.348,
+      6.514,
+      10.348
+    ],
+    "tail50": 0.404,
+    "spk": 70.874,
+    "spk_xutt": 62.479,
+    "msr_utmos": 2.4559,
+    "msr_utmos_ci": [
+      2.346,
+      2.566
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 101,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 101,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "id",
+    "wer": [
+      9.795,
+      7.917,
+      9.795
+    ],
+    "wer_ci": [
+      7.176,
+      12.782,
+      7.176,
+      12.782
+    ],
+    "tail50": 2.247,
+    "spk": 75.592,
+    "spk_xutt": 67.125,
+    "msr_utmos": 2.2748,
+    "msr_utmos_ci": [
+      2.199,
+      2.352
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 134,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 134,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "it",
+    "wer": [
+      3.1,
+      3.1,
+      3.1
+    ],
+    "wer_ci": [
+      1.587,
+      5.023,
+      1.587,
+      5.023
+    ],
+    "tail50": 0.0,
+    "spk": 74.425,
+    "spk_xutt": 65.946,
+    "msr_utmos": 2.2658,
+    "msr_utmos_ci": [
+      2.143,
+      2.394
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 67,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 67,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "ja",
+    "wer": [
+      2.182,
+      2.182,
+      2.182
+    ],
+    "wer_ci": [
+      1.063,
+      3.465,
+      1.063,
+      3.465
+    ],
+    "tail50": 0.0,
+    "spk": 74.234,
+    "spk_xutt": 69.211,
+    "msr_utmos": 2.4506,
+    "msr_utmos_ci": [
+      2.335,
+      2.566
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 82,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 82,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "ko",
+    "wer": [
+      4.54,
+      3.3,
+      4.54
+    ],
+    "wer_ci": [
+      2.192,
+      7.673,
+      2.192,
+      7.673
+    ],
+    "tail50": 1.525,
+    "spk": 74.755,
+    "spk_xutt": 68.503,
+    "msr_utmos": 2.5966,
+    "msr_utmos_ci": [
+      2.489,
+      2.701
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 88,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 88,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "nl",
+    "wer": [
+      3.375,
+      3.375,
+      3.375
+    ],
+    "wer_ci": [
+      2.269,
+      4.646,
+      2.269,
+      4.646
+    ],
+    "tail50": 0.0,
+    "spk": 71.161,
+    "spk_xutt": 62.077,
+    "msr_utmos": 2.5277,
+    "msr_utmos_ci": [
+      2.438,
+      2.619
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 113,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 113,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "pl",
+    "wer": [
+      3.711,
+      2.827,
+      3.711
+    ],
+    "wer_ci": [
+      2.049,
+      5.992,
+      2.049,
+      5.992
+    ],
+    "tail50": 0.911,
+    "spk": 77.329,
+    "spk_xutt": 67.83,
+    "msr_utmos": 2.4786,
+    "msr_utmos_ci": [
+      2.391,
+      2.565
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 114,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 114,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "pt",
+    "wer": [
+      3.155,
+      2.458,
+      3.155
+    ],
+    "wer_ci": [
+      1.719,
+      5.043,
+      1.719,
+      5.043
+    ],
+    "tail50": 1.257,
+    "spk": 74.353,
+    "spk_xutt": 65.94,
+    "msr_utmos": 2.4503,
+    "msr_utmos_ci": [
+      2.341,
+      2.555
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 87,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 87,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "ru",
+    "wer": [
+      4.802,
+      4.802,
+      4.802
+    ],
+    "wer_ci": [
+      3.327,
+      6.512,
+      3.327,
+      6.512
+    ],
+    "tail50": 0.0,
+    "spk": 74.348,
+    "spk_xutt": 62.702,
+    "msr_utmos": 2.3713,
+    "msr_utmos_ci": [
+      2.276,
+      2.467
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 73,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 73,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "th",
+    "wer": [
+      5.33,
+      2.49,
+      5.33
+    ],
+    "wer_ci": [
+      2.416,
+      8.866,
+      2.416,
+      8.866
+    ],
+    "tail50": 2.913,
+    "spk": 75.789,
+    "spk_xutt": 70.263,
+    "msr_utmos": 2.5529,
+    "msr_utmos_ci": [
+      2.459,
+      2.647
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 122,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 122,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "tl",
+    "wer": [
+      6.33,
+      5.522,
+      6.33
+    ],
+    "wer_ci": [
+      4.481,
+      8.598,
+      4.481,
+      8.598
+    ],
+    "tail50": 0.938,
+    "spk": 72.65,
+    "spk_xutt": 65.99,
+    "msr_utmos": 2.4788,
+    "msr_utmos_ci": [
+      2.397,
+      2.559
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 120,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 120,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "tr",
+    "wer": [
+      5.769,
+      5.322,
+      5.769
+    ],
+    "wer_ci": [
+      4.284,
+      7.46,
+      4.284,
+      7.46
+    ],
+    "tail50": 0.73,
+    "spk": 75.582,
+    "spk_xutt": 67.952,
+    "msr_utmos": 2.3963,
+    "msr_utmos_ci": [
+      2.308,
+      2.484
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 138,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 138,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "uk",
+    "wer": [
+      5.736,
+      5.736,
+      5.736
+    ],
+    "wer_ci": [
+      4.371,
+      7.222,
+      4.371,
+      7.222
+    ],
+    "tail50": 0.0,
+    "spk": 75.337,
+    "spk_xutt": 66.875,
+    "msr_utmos": 2.4522,
+    "msr_utmos_ci": [
+      2.372,
+      2.534
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 116,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 116,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "vi",
+    "wer": [
+      3.95,
+      3.95,
+      3.95
+    ],
+    "wer_ci": [
+      2.801,
+      5.242,
+      2.801,
+      5.242
+    ],
+    "tail50": 0.0,
+    "spk": 77.112,
+    "spk_xutt": 71.489,
+    "msr_utmos": 2.4018,
+    "msr_utmos_ci": [
+      2.29,
+      2.513
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 108,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 108,
+      "coverage": 1.0
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "zh",
+    "wer": [
+      2.663,
+      1.954,
+      2.602
+    ],
+    "wer_ci": [
+      1.415,
+      4.254,
+      1.387,
+      4.163
+    ],
+    "tail50": 0.861,
+    "spk": 75.424,
+    "spk_xutt": 69.776,
+    "msr_utmos": 2.4328,
+    "msr_utmos_ci": [
+      2.322,
+      2.547
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 91,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 91,
+      "coverage": 1.0
+    }
+  },
+  {
     "model": "audio8-tts-realistic-0.6b",
     "task": "clean_delta",
     "set": "ar",
@@ -103471,6 +107376,1406 @@
     "msr_utmos_ci": [
       3.003,
       3.362
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 5,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 5,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "ar",
+    "wer": [
+      6.338,
+      6.338,
+      6.338
+    ],
+    "wer_ci": [
+      0.98,
+      14.671,
+      0.98,
+      14.671
+    ],
+    "tail50": 0.0,
+    "spk": 85.112,
+    "spk_xutt": null,
+    "msr_utmos": 2.6617,
+    "msr_utmos_ci": [
+      2.086,
+      3.267
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 6,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 6,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "bg",
+    "wer": [
+      19.231,
+      9.231,
+      19.231
+    ],
+    "wer_ci": [
+      0.0,
+      42.308,
+      0.0,
+      42.308
+    ],
+    "tail50": 16.667,
+    "spk": 76.288,
+    "spk_xutt": null,
+    "msr_utmos": 3.0807,
+    "msr_utmos_ci": [
+      2.936,
+      3.227
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 6,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 6,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "ca",
+    "wer": [
+      1.806,
+      1.806,
+      1.806
+    ],
+    "wer_ci": [
+      0.0,
+      4.028,
+      0.0,
+      4.028
+    ],
+    "tail50": 0.0,
+    "spk": 75.933,
+    "spk_xutt": null,
+    "msr_utmos": 2.7753,
+    "msr_utmos_ci": [
+      2.575,
+      2.967
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 6,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 6,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "cs",
+    "wer": [
+      2.564,
+      2.564,
+      2.564
+    ],
+    "wer_ci": [
+      0.0,
+      7.692,
+      0.0,
+      7.692
+    ],
+    "tail50": 0.0,
+    "spk": 77.975,
+    "spk_xutt": null,
+    "msr_utmos": 3.2433,
+    "msr_utmos_ci": [
+      3.1,
+      3.367
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 6,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 6,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "da",
+    "wer": [
+      19.127,
+      8.426,
+      19.127
+    ],
+    "wer_ci": [
+      3.889,
+      42.143,
+      3.889,
+      42.143
+    ],
+    "tail50": 14.286,
+    "spk": 78.51,
+    "spk_xutt": null,
+    "msr_utmos": 3.3058,
+    "msr_utmos_ci": [
+      3.009,
+      3.616
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 7,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 7,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "de",
+    "wer": [
+      24.569,
+      24.569,
+      24.569
+    ],
+    "wer_ci": [
+      12.019,
+      37.825,
+      12.019,
+      37.825
+    ],
+    "tail50": 0.0,
+    "spk": 76.727,
+    "spk_xutt": null,
+    "msr_utmos": 3.2937,
+    "msr_utmos_ci": [
+      3.125,
+      3.508
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 4,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 4,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "el",
+    "wer": [
+      48.26,
+      42.825,
+      48.26
+    ],
+    "wer_ci": [
+      41.689,
+      59.46,
+      41.689,
+      59.46
+    ],
+    "tail50": 20.0,
+    "spk": 76.934,
+    "spk_xutt": null,
+    "msr_utmos": 3.0875,
+    "msr_utmos_ci": [
+      2.838,
+      3.337
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 5,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 5,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "en",
+    "wer": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "wer_ci": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "tail50": 0.0,
+    "spk": 76.633,
+    "spk_xutt": null,
+    "msr_utmos": 3.3717,
+    "msr_utmos_ci": [
+      3.142,
+      3.672
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 3,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 3,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "es",
+    "wer": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "wer_ci": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "tail50": 0.0,
+    "spk": 76.727,
+    "spk_xutt": null,
+    "msr_utmos": 3.3226,
+    "msr_utmos_ci": [
+      2.942,
+      3.625
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 3,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 3,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "fa",
+    "wer": [
+      31.667,
+      26.418,
+      31.667
+    ],
+    "wer_ci": [
+      23.448,
+      43.3,
+      23.448,
+      43.3
+    ],
+    "tail50": 14.286,
+    "spk": 87.036,
+    "spk_xutt": null,
+    "msr_utmos": 3.5524,
+    "msr_utmos_ci": [
+      3.438,
+      3.656
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 7,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 7,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "fi",
+    "wer": [
+      4.315,
+      4.315,
+      4.315
+    ],
+    "wer_ci": [
+      0.0,
+      10.565,
+      0.0,
+      10.565
+    ],
+    "tail50": 0.0,
+    "spk": 79.616,
+    "spk_xutt": null,
+    "msr_utmos": 3.4848,
+    "msr_utmos_ci": [
+      3.189,
+      3.765
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 8,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 8,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "fil",
+    "wer": [
+      9.318,
+      9.318,
+      9.318
+    ],
+    "wer_ci": [
+      0.0,
+      24.318,
+      0.0,
+      24.318
+    ],
+    "tail50": 0.0,
+    "spk": 82.06,
+    "spk_xutt": null,
+    "msr_utmos": 2.9646,
+    "msr_utmos_ci": [
+      2.44,
+      3.489
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 5,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 5,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "fr",
+    "wer": [
+      26.267,
+      26.267,
+      26.267
+    ],
+    "wer_ci": [
+      9.677,
+      42.857,
+      9.677,
+      42.857
+    ],
+    "tail50": 0.0,
+    "spk": 78.505,
+    "spk_xutt": null,
+    "msr_utmos": 3.1651,
+    "msr_utmos_ci": [
+      2.787,
+      3.595
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 4,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 4,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "he",
+    "wer": [
+      18.41,
+      18.41,
+      18.41
+    ],
+    "wer_ci": [
+      3.761,
+      33.06,
+      3.761,
+      33.06
+    ],
+    "tail50": 0.0,
+    "spk": 72.648,
+    "spk_xutt": null,
+    "msr_utmos": 3.6419,
+    "msr_utmos_ci": [
+      3.523,
+      3.81
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 5,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 5,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "hi",
+    "wer": [
+      26.791,
+      20.14,
+      26.791
+    ],
+    "wer_ci": [
+      10.551,
+      44.671,
+      10.551,
+      44.671
+    ],
+    "tail50": 11.111,
+    "spk": 74.518,
+    "spk_xutt": null,
+    "msr_utmos": 3.279,
+    "msr_utmos_ci": [
+      3.05,
+      3.499
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 9,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 9,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "hr",
+    "wer": [
+      6.466,
+      6.466,
+      6.466
+    ],
+    "wer_ci": [
+      0.99,
+      13.609,
+      0.99,
+      13.609
+    ],
+    "tail50": 0.0,
+    "spk": 70.393,
+    "spk_xutt": null,
+    "msr_utmos": 3.6798,
+    "msr_utmos_ci": [
+      3.391,
+      3.91
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 7,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 7,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "hu",
+    "wer": [
+      31.712,
+      16.25,
+      31.712
+    ],
+    "wer_ci": [
+      13.333,
+      51.355,
+      13.333,
+      51.355
+    ],
+    "tail50": 33.333,
+    "spk": 72.562,
+    "spk_xutt": null,
+    "msr_utmos": 3.5002,
+    "msr_utmos_ci": [
+      3.24,
+      3.679
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 6,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 6,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "id",
+    "wer": [
+      1.961,
+      1.961,
+      1.961
+    ],
+    "wer_ci": [
+      0.0,
+      5.882,
+      0.0,
+      5.882
+    ],
+    "tail50": 0.0,
+    "spk": 80.125,
+    "spk_xutt": null,
+    "msr_utmos": 2.767,
+    "msr_utmos_ci": [
+      2.599,
+      2.947
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 6,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 6,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "it",
+    "wer": [
+      12.061,
+      12.061,
+      12.061
+    ],
+    "wer_ci": [
+      0.0,
+      24.121,
+      0.0,
+      24.121
+    ],
+    "tail50": 0.0,
+    "spk": 64.995,
+    "spk_xutt": null,
+    "msr_utmos": 3.0002,
+    "msr_utmos_ci": [
+      2.807,
+      3.193
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 4,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 4,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "ja",
+    "wer": [
+      21.172,
+      21.172,
+      21.172
+    ],
+    "wer_ci": [
+      5.489,
+      36.855,
+      5.489,
+      36.855
+    ],
+    "tail50": 0.0,
+    "spk": 79.293,
+    "spk_xutt": null,
+    "msr_utmos": 3.2575,
+    "msr_utmos_ci": [
+      2.792,
+      3.638
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 4,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 4,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "ko",
+    "wer": [
+      37.466,
+      32.77,
+      37.466
+    ],
+    "wer_ci": [
+      32.128,
+      46.983,
+      32.128,
+      46.983
+    ],
+    "tail50": 20.0,
+    "spk": 84.878,
+    "spk_xutt": null,
+    "msr_utmos": 3.1156,
+    "msr_utmos_ci": [
+      2.912,
+      3.314
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 5,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 5,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "ms",
+    "wer": [
+      20.313,
+      13.788,
+      20.313
+    ],
+    "wer_ci": [
+      4.545,
+      37.96,
+      4.545,
+      37.96
+    ],
+    "tail50": 16.667,
+    "spk": 77.877,
+    "spk_xutt": null,
+    "msr_utmos": 2.8474,
+    "msr_utmos_ci": [
+      2.581,
+      3.123
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 6,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 6,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "nb",
+    "wer": [
+      2.201,
+      2.201,
+      2.201
+    ],
+    "wer_ci": [
+      0.0,
+      4.571,
+      0.0,
+      4.571
+    ],
+    "tail50": 0.0,
+    "spk": 65.219,
+    "spk_xutt": null,
+    "msr_utmos": 3.1012,
+    "msr_utmos_ci": [
+      2.846,
+      3.36
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 7,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 7,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "nl",
+    "wer": [
+      0.0,
+      0.0,
+      0.0
+    ],
+    "wer_ci": [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    "tail50": 0.0,
+    "spk": 68.183,
+    "spk_xutt": null,
+    "msr_utmos": 3.6536,
+    "msr_utmos_ci": [
+      3.578,
+      3.732
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 6,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 6,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "pl",
+    "wer": [
+      31.449,
+      26.16,
+      31.449
+    ],
+    "wer_ci": [
+      17.813,
+      44.846,
+      17.813,
+      44.846
+    ],
+    "tail50": 16.667,
+    "spk": 81.213,
+    "spk_xutt": null,
+    "msr_utmos": 2.7616,
+    "msr_utmos_ci": [
+      2.731,
+      2.793
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 6,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 6,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "pt",
+    "wer": [
+      14.198,
+      14.198,
+      14.198
+    ],
+    "wer_ci": [
+      0.0,
+      32.865,
+      0.0,
+      32.865
+    ],
+    "tail50": 0.0,
+    "spk": 82.79,
+    "spk_xutt": null,
+    "msr_utmos": 3.3365,
+    "msr_utmos_ci": [
+      3.24,
+      3.434
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 5,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 5,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "ro",
+    "wer": [
+      1.443,
+      1.443,
+      1.443
+    ],
+    "wer_ci": [
+      0.0,
+      3.404,
+      0.0,
+      3.404
+    ],
+    "tail50": 0.0,
+    "spk": 70.41,
+    "spk_xutt": null,
+    "msr_utmos": 3.5783,
+    "msr_utmos_ci": [
+      3.402,
+      3.791
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 6,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 6,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "ru",
+    "wer": [
+      56.941,
+      44.103,
+      56.941
+    ],
+    "wer_ci": [
+      41.538,
+      83.129,
+      41.538,
+      83.129
+    ],
+    "tail50": 25.0,
+    "spk": 82.765,
+    "spk_xutt": null,
+    "msr_utmos": 3.254,
+    "msr_utmos_ci": [
+      3.187,
+      3.321
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 4,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 4,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "sk",
+    "wer": [
+      9.89,
+      9.89,
+      9.89
+    ],
+    "wer_ci": [
+      0.0,
+      21.978,
+      0.0,
+      21.978
+    ],
+    "tail50": 0.0,
+    "spk": 69.123,
+    "spk_xutt": null,
+    "msr_utmos": 3.4093,
+    "msr_utmos_ci": [
+      3.055,
+      3.736
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 7,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 7,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "sv",
+    "wer": [
+      2.972,
+      2.972,
+      2.972
+    ],
+    "wer_ci": [
+      0.752,
+      5.739,
+      0.752,
+      5.739
+    ],
+    "tail50": 0.0,
+    "spk": 56.83,
+    "spk_xutt": null,
+    "msr_utmos": 3.4596,
+    "msr_utmos_ci": [
+      3.293,
+      3.609
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 7,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 7,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "th",
+    "wer": [
+      27.341,
+      16.252,
+      27.341
+    ],
+    "wer_ci": [
+      6.811,
+      49.757,
+      6.811,
+      49.757
+    ],
+    "tail50": 20.0,
+    "spk": 80.488,
+    "spk_xutt": null,
+    "msr_utmos": 3.2893,
+    "msr_utmos_ci": [
+      2.84,
+      3.727
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 5,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 5,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "tr",
+    "wer": [
+      40.292,
+      31.016,
+      40.292
+    ],
+    "wer_ci": [
+      20.475,
+      60.43,
+      20.475,
+      60.43
+    ],
+    "tail50": 16.667,
+    "spk": 75.925,
+    "spk_xutt": null,
+    "msr_utmos": 3.1774,
+    "msr_utmos_ci": [
+      2.916,
+      3.414
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 6,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 6,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "uk",
+    "wer": [
+      10.621,
+      10.621,
+      10.621
+    ],
+    "wer_ci": [
+      0.0,
+      24.907,
+      0.0,
+      24.907
+    ],
+    "tail50": 0.0,
+    "spk": 81.508,
+    "spk_xutt": null,
+    "msr_utmos": 3.2926,
+    "msr_utmos_ci": [
+      2.908,
+      3.645
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 5,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 5,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "vi",
+    "wer": [
+      12.038,
+      12.038,
+      12.038
+    ],
+    "wer_ci": [
+      6.532,
+      17.462,
+      6.532,
+      17.462
+    ],
+    "tail50": 0.0,
+    "spk": 84.11,
+    "spk_xutt": null,
+    "msr_utmos": 3.2444,
+    "msr_utmos_ci": [
+      3.047,
+      3.431
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 9,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 9,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "zh",
+    "wer": [
+      36.218,
+      26.939,
+      36.218
+    ],
+    "wer_ci": [
+      15.429,
+      57.714,
+      15.429,
+      57.714
+    ],
+    "tail50": 20.0,
+    "spk": 79.356,
+    "spk_xutt": null,
+    "msr_utmos": 3.2436,
+    "msr_utmos_ci": [
+      3.017,
+      3.443
     ],
     "mpm_span": null,
     "rhythm_x": null,
@@ -156290,6 +161595,806 @@
     }
   },
   {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "ar",
+    "wer": [
+      22.702,
+      17.472,
+      22.702
+    ],
+    "wer_ci": [
+      10.88,
+      36.606,
+      10.88,
+      36.606
+    ],
+    "tail50": 9.091,
+    "spk": 78.305,
+    "spk_xutt": 71.147,
+    "msr_utmos": 2.2882,
+    "msr_utmos_ci": [
+      1.895,
+      2.7
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 11,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 11,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "de",
+    "wer": [
+      5.608,
+      5.608,
+      5.608
+    ],
+    "wer_ci": [
+      0.37,
+      12.275,
+      0.37,
+      12.275
+    ],
+    "tail50": 0.0,
+    "spk": 77.917,
+    "spk_xutt": 67.513,
+    "msr_utmos": 3.4174,
+    "msr_utmos_ci": [
+      2.711,
+      3.862
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 6,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 6,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "en",
+    "wer": [
+      3.667,
+      3.667,
+      3.667
+    ],
+    "wer_ci": [
+      0.0,
+      7.667,
+      0.0,
+      7.667
+    ],
+    "tail50": 0.0,
+    "spk": 80.742,
+    "spk_xutt": 71.414,
+    "msr_utmos": 3.4116,
+    "msr_utmos_ci": [
+      3.166,
+      3.657
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 5,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 5,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "es",
+    "wer": [
+      7.495,
+      7.495,
+      7.495
+    ],
+    "wer_ci": [
+      2.083,
+      13.692,
+      2.083,
+      13.692
+    ],
+    "tail50": 0.0,
+    "spk": 76.52,
+    "spk_xutt": 64.565,
+    "msr_utmos": 2.3757,
+    "msr_utmos_ci": [
+      1.904,
+      2.815
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 6,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 6,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "fr",
+    "wer": [
+      4.042,
+      4.042,
+      4.042
+    ],
+    "wer_ci": [
+      1.918,
+      5.939,
+      1.918,
+      5.939
+    ],
+    "tail50": 0.0,
+    "spk": 72.26,
+    "spk_xutt": 61.7,
+    "msr_utmos": 2.2826,
+    "msr_utmos_ci": [
+      1.801,
+      2.877
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 7,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 7,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "hi",
+    "wer": [
+      35.599,
+      29.219,
+      35.599
+    ],
+    "wer_ci": [
+      20.015,
+      52.323,
+      20.015,
+      52.323
+    ],
+    "tail50": 10.0,
+    "spk": 74.33,
+    "spk_xutt": 67.561,
+    "msr_utmos": 2.533,
+    "msr_utmos_ci": [
+      2.141,
+      2.949
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 10,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 10,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "id",
+    "wer": [
+      14.965,
+      14.965,
+      14.965
+    ],
+    "wer_ci": [
+      8.957,
+      21.259,
+      8.957,
+      21.259
+    ],
+    "tail50": 0.0,
+    "spk": 77.743,
+    "spk_xutt": 71.941,
+    "msr_utmos": 2.535,
+    "msr_utmos_ci": [
+      2.215,
+      2.832
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 14,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 14,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "it",
+    "wer": [
+      18.566,
+      2.279,
+      18.566
+    ],
+    "wer_ci": [
+      0.855,
+      51.503,
+      0.855,
+      51.503
+    ],
+    "tail50": 16.667,
+    "spk": 84.007,
+    "spk_xutt": 74.657,
+    "msr_utmos": 2.8596,
+    "msr_utmos_ci": [
+      2.15,
+      3.566
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 6,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 6,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "ja",
+    "wer": [
+      0.747,
+      0.747,
+      0.747
+    ],
+    "wer_ci": [
+      0.0,
+      2.029,
+      0.0,
+      2.029
+    ],
+    "tail50": 0.0,
+    "spk": 83.061,
+    "spk_xutt": 77.603,
+    "msr_utmos": 2.881,
+    "msr_utmos_ci": [
+      2.31,
+      3.361
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 8,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 8,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "ko",
+    "wer": [
+      16.509,
+      16.509,
+      16.509
+    ],
+    "wer_ci": [
+      5.374,
+      28.186,
+      5.374,
+      28.186
+    ],
+    "tail50": 0.0,
+    "spk": 69.756,
+    "spk_xutt": 62.52,
+    "msr_utmos": 2.1303,
+    "msr_utmos_ci": [
+      1.666,
+      2.666
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 9,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 9,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "nl",
+    "wer": [
+      2.911,
+      2.911,
+      2.911
+    ],
+    "wer_ci": [
+      0.535,
+      6.209,
+      0.535,
+      6.209
+    ],
+    "tail50": 0.0,
+    "spk": 76.61,
+    "spk_xutt": 67.998,
+    "msr_utmos": 2.8747,
+    "msr_utmos_ci": [
+      2.446,
+      3.247
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 11,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 11,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "pl",
+    "wer": [
+      7.354,
+      7.354,
+      7.354
+    ],
+    "wer_ci": [
+      1.667,
+      13.778,
+      1.667,
+      13.778
+    ],
+    "tail50": 0.0,
+    "spk": 77.283,
+    "spk_xutt": 67.375,
+    "msr_utmos": 2.5323,
+    "msr_utmos_ci": [
+      2.271,
+      2.771
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 10,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 10,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "pt",
+    "wer": [
+      0.625,
+      0.625,
+      0.625
+    ],
+    "wer_ci": [
+      0.0,
+      1.54,
+      0.0,
+      1.54
+    ],
+    "tail50": 0.0,
+    "spk": 78.465,
+    "spk_xutt": 72.114,
+    "msr_utmos": 2.4779,
+    "msr_utmos_ci": [
+      1.83,
+      3.113
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 8,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 8,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "ru",
+    "wer": [
+      11.562,
+      11.562,
+      11.562
+    ],
+    "wer_ci": [
+      2.038,
+      23.142,
+      2.038,
+      23.142
+    ],
+    "tail50": 0.0,
+    "spk": 79.017,
+    "spk_xutt": 69.629,
+    "msr_utmos": 2.43,
+    "msr_utmos_ci": [
+      1.89,
+      3.048
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 7,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 7,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "th",
+    "wer": [
+      2.904,
+      2.904,
+      2.904
+    ],
+    "wer_ci": [
+      0.72,
+      6.166,
+      0.72,
+      6.166
+    ],
+    "tail50": 0.0,
+    "spk": 78.42,
+    "spk_xutt": 73.553,
+    "msr_utmos": 2.8262,
+    "msr_utmos_ci": [
+      2.38,
+      3.267
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 12,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 12,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "tl",
+    "wer": [
+      5.155,
+      5.155,
+      5.155
+    ],
+    "wer_ci": [
+      2.198,
+      9.103,
+      2.198,
+      9.103
+    ],
+    "tail50": 0.0,
+    "spk": 75.293,
+    "spk_xutt": 65.382,
+    "msr_utmos": 2.6763,
+    "msr_utmos_ci": [
+      2.224,
+      3.117
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 12,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 12,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "tr",
+    "wer": [
+      8.489,
+      8.489,
+      8.489
+    ],
+    "wer_ci": [
+      2.131,
+      16.047,
+      2.131,
+      16.047
+    ],
+    "tail50": 0.0,
+    "spk": 79.832,
+    "spk_xutt": 72.885,
+    "msr_utmos": 2.5167,
+    "msr_utmos_ci": [
+      2.206,
+      2.833
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 13,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 13,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "uk",
+    "wer": [
+      13.919,
+      13.919,
+      13.919
+    ],
+    "wer_ci": [
+      7.544,
+      20.788,
+      7.544,
+      20.788
+    ],
+    "tail50": 0.0,
+    "spk": 73.609,
+    "spk_xutt": 65.317,
+    "msr_utmos": 2.3643,
+    "msr_utmos_ci": [
+      2.037,
+      2.692
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 12,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 12,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "vi",
+    "wer": [
+      4.062,
+      4.062,
+      4.062
+    ],
+    "wer_ci": [
+      1.641,
+      7.17,
+      1.641,
+      7.17
+    ],
+    "tail50": 0.0,
+    "spk": 79.263,
+    "spk_xutt": 74.129,
+    "msr_utmos": 2.5019,
+    "msr_utmos_ci": [
+      2.138,
+      2.867
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 16,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 16,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "zh",
+    "wer": [
+      26.529,
+      26.529,
+      26.529
+    ],
+    "wer_ci": [
+      15.263,
+      36.631,
+      15.263,
+      36.631
+    ],
+    "tail50": 0.0,
+    "spk": 76.843,
+    "spk_xutt": 72.959,
+    "msr_utmos": 2.2695,
+    "msr_utmos_ci": [
+      1.911,
+      2.667
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 9,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 9,
+      "coverage": 1.0,
+      "backfilled": true
+    }
+  },
+  {
     "model": "audio8-tts-realistic-0.6b",
     "task": "in-the-wild_mini",
     "set": "ar",
@@ -176696,6 +182801,48 @@
     }
   },
   {
+    "model": "zonos3-small_reference",
+    "task": "clean_delta",
+    "set": "ALL",
+    "wer": [
+      17.583,
+      14.369,
+      17.583
+    ],
+    "wer_ci": [
+      15.33,
+      19.83,
+      15.33,
+      19.83
+    ],
+    "tail50": 6.991,
+    "spk": 76.665,
+    "spk_xutt": null,
+    "msr_utmos": 3.2343,
+    "msr_utmos_ci": [
+      3.187,
+      3.282
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 200,
+    "panel": {
+      "kind": "delta",
+      "source_task": "clean",
+      "selector": "delta",
+      "k": 200,
+      "coverage": 1.0,
+      "langs": 35,
+      "backfilled": true,
+      "aggregate": true
+    }
+  },
+  {
     "model": "audio8-tts-realistic-0.6b",
     "task": "clean_mini",
     "set": "ALL",
@@ -177788,6 +183935,48 @@
     }
   },
   {
+    "model": "zonos3-small_reference",
+    "task": "clean_mini",
+    "set": "ALL",
+    "wer": [
+      5.001,
+      4.923,
+      5.0
+    ],
+    "wer_ci": [
+      4.77,
+      5.237,
+      4.77,
+      5.235
+    ],
+    "tail50": 0.148,
+    "spk": 78.175,
+    "spk_xutt": null,
+    "msr_utmos": 3.1527,
+    "msr_utmos_ci": [
+      3.143,
+      3.162
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 3500,
+    "panel": {
+      "kind": "mini",
+      "source_task": "clean",
+      "selector": "strat_meta",
+      "k": 3500,
+      "coverage": 1.0,
+      "langs": 35,
+      "backfilled": false,
+      "aggregate": true
+    }
+  },
+  {
     "model": "audio8-tts-realistic-0.6b",
     "task": "in-the-wild_delta",
     "set": "ALL",
@@ -178733,6 +184922,48 @@
     "msr_utmos_ci": [
       2.604,
       2.784
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 192,
+    "panel": {
+      "kind": "delta",
+      "source_task": "in-the-wild",
+      "selector": "delta",
+      "k": 192,
+      "coverage": 1.0,
+      "langs": 20,
+      "backfilled": true,
+      "aggregate": true
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_delta",
+    "set": "ALL",
+    "wer": [
+      10.671,
+      9.276,
+      10.671
+    ],
+    "wer_ci": [
+      8.557,
+      12.968,
+      8.557,
+      12.968
+    ],
+    "tail50": 1.788,
+    "spk": 77.464,
+    "spk_xutt": 69.598,
+    "msr_utmos": 2.6092,
+    "msr_utmos_ci": [
+      2.511,
+      2.712
     ],
     "mpm_span": null,
     "rhythm_x": null,
@@ -179846,6 +186077,48 @@
     }
   },
   {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild_mini",
+    "set": "ALL",
+    "wer": [
+      4.591,
+      3.974,
+      4.588
+    ],
+    "wer_ci": [
+      4.17,
+      5.043,
+      4.167,
+      5.039
+    ],
+    "tail50": 0.746,
+    "spk": 74.401,
+    "spk_xutt": 66.52,
+    "msr_utmos": 2.4511,
+    "msr_utmos_ci": [
+      2.427,
+      2.475
+    ],
+    "mpm_span": null,
+    "rhythm_x": null,
+    "rhythm_rate_x": null,
+    "pitch_range_x": null,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 1919,
+    "panel": {
+      "kind": "mini",
+      "source_task": "in-the-wild",
+      "selector": "strat_meta",
+      "k": 1919,
+      "coverage": 1.0,
+      "langs": 20,
+      "backfilled": false,
+      "aggregate": true
+    }
+  },
+  {
     "model": "audio8-tts-realistic-0.6b",
     "task": "clean",
     "set": "ALL",
@@ -180840,6 +187113,34 @@
     "rhythm_x": 5.8799,
     "rhythm_rate_x": 7.758,
     "pitch_range_x": 5.978,
+    "paired_dur": null,
+    "paired_pause": null,
+    "paired_range": null,
+    "n": 57366,
+    "macro": {
+      "langs": 35,
+      "of": 35
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "clean",
+    "set": "ALL",
+    "wer": [
+      5.002,
+      4.856,
+      4.986
+    ],
+    "wer_ci": null,
+    "tail50": 0.2418,
+    "spk": 78.0543,
+    "spk_xutt": null,
+    "msr_utmos": 3.1571,
+    "msr_utmos_ci": null,
+    "mpm_span": 0.0426,
+    "rhythm_x": 3.917,
+    "rhythm_rate_x": 4.8808,
+    "pitch_range_x": 2.1933,
     "paired_dur": null,
     "paired_pause": null,
     "paired_range": null,
@@ -181847,6 +188148,34 @@
     "paired_dur": 0.311,
     "paired_pause": 1.6736,
     "paired_range": 0.4935,
+    "n": 17155,
+    "macro": {
+      "langs": 20,
+      "of": 20
+    }
+  },
+  {
+    "model": "zonos3-small_reference",
+    "task": "in-the-wild",
+    "set": "ALL",
+    "wer": [
+      4.725,
+      4.111,
+      4.717
+    ],
+    "wer_ci": null,
+    "tail50": 0.8095,
+    "spk": 74.2495,
+    "spk_xutt": 66.328,
+    "msr_utmos": 2.4502,
+    "msr_utmos_ci": null,
+    "mpm_span": null,
+    "rhythm_x": 1.5492,
+    "rhythm_rate_x": 1.7941,
+    "pitch_range_x": 1.6744,
+    "paired_dur": 0.2024,
+    "paired_pause": 0.8018,
+    "paired_range": 0.3965,
     "n": 17155,
     "macro": {
       "langs": 20,
